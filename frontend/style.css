@@ -1,0 +1,51 @@
+ @font-face {
+  font-family: 'Figtree-ExtraBold';
+  src: url('/assets/fonts/static/Figtree-ExtraBold.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Figtree';
+  src: url('/assets/fonts/static/Figtree-Medium.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body{
+    margin: 0%;
+    background-color:  hsl(47, 88%, 63%);
+}
+.card{
+    margin-top: 15px;
+    background-color: hsl(0, 0%, 100%);
+    max-width: 350px;
+    max-height: 520px;
+    position: relative;
+    top: 50%;
+    left: 35%;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1.5px solid hsl(0, 0%, 7%);
+    box-shadow: 12px 12px 0px hsl(0, 0%, 7%);
+}
+#image{
+    border-radius: 10px;
+    border-color: black;
+    margin: 5px;  
+     
+}
+.content{
+    margin: 5px;
+   
+}
+.namepdp{
+    display: flex;
+    gap: 15px;
+}
+h2{
+    font-family:'Figtree-ExtraBold';
+}
+h3,p{
+    font-family: 'Figtree';
+}
